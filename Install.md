@@ -1,1 +1,3 @@
-Coming soon!!
+#Installation
+
+Installation is possible only with Composer:
